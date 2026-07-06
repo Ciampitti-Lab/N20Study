@@ -1,0 +1,19 @@
+paths:
+  apsimx_standards: "/depot/ciampitti/data/N2oStudyData/apsim_simulation_files"
+  simulation_output: "/depot/ciampitti/data/N2oStudyData/simulation_running_files"
+  weather_folder:    "/depot/ciampitti/data/N2oStudyData/weather"
+  soils_csv:         "/depot/ciampitti/data/N2oStudyData/soil/soil_apsim.csv"
+  planting_dates_corn: "/depot/ciampitti/data/N2oStudyData/sowing_dates/avg_planting_corn.csv"
+  planting_dates_soy: "/depot/ciampitti/data/N2oStudyData/sowing_dates/avg_planting_soybeans.csv"
+  weather:    "/depot/ciampitti/data/N2oStudyData/weather"
+  default_file: "/depot/ciampitti/data/N2oStudyData/apsim_files_config/CornSoybean_Unique"
+apsimx_standards:
+  notillage: "CornSoy_Notilage.apsimx"
+  tillage:   "CornSoy_tilage.apsimx"
+
+params:
+  nitrogen_rates:
+    start: 0
+    stop:  320
+    step:  10
+
